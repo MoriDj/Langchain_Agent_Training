@@ -1,0 +1,23 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+ollama = "*"
+ipykernel = "*"
+chromadb = "*"
+langchain = "*"
+langchain-openai = "*"
+torch = "*"
+torchvision = "*"
+python-dotenv = "*"
+langchain-community = "*"
+langgraph = "*"
+langchain-ollama = "*"
+langchain-core = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.10"
